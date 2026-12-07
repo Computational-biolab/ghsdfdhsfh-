@@ -17,10 +17,10 @@ viennaRNA
 # Optional: smaller pure-python helpers
 tqdm
 #name: rnalig
-channels:
+#channels:
   - conda-forge
   - bioconda
-dependencies:
+#dependencies:
   - python=3.10
   - rdkit
   - freesasa
