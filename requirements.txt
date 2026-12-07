@@ -16,6 +16,11 @@ networkx
 viennaRNA
 # Optional: smaller pure-python helpers
 tqdm
+rdkit
+freesasa
+viennarna
+openbabel
+mdanalysis
 #name: rnalig
 #channels:
   - conda-forge
