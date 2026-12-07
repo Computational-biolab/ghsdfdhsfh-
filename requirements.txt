@@ -16,7 +16,7 @@ networkx
 viennaRNA
 # Optional: smaller pure-python helpers
 tqdm
-name: rnalig
+#name: rnalig
 channels:
   - conda-forge
   - bioconda
