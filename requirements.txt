@@ -1,5 +1,5 @@
 # Core GUI and data
-streamlit>=1.18
+streamlit
 pandas
 numpy
 scipy
@@ -11,7 +11,7 @@ pubchempy
 MDAnalysis
 matplotlib
 seaborn
-scikit-learn==1.6.1
+scikit-learn
 networkx
 viennaRNA
 # Optional: smaller pure-python helpers
