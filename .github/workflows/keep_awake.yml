@@ -1,10 +1,8 @@
-name: Keep Streamlit App Awake
+name: Wake NucLigs
 
 on:
   schedule:
-    # Runs twice daily (00:00 UTC and 12:00 UTC)
-    - cron: '0 0,12 * * *'
-
+    - cron: '17 */2 * * *'
   workflow_dispatch:
 
 jobs:
@@ -14,4 +12,10 @@ jobs:
     steps:
       - name: Ping Streamlit App
         run: |
-          curl -I https://rnalig-gui.streamlit.app/
+          curl -L \
+            --retry 4 \
+            --retry-delay 20 \
+            --connect-timeout 30 \
+            --max-time 180 \
+            -A "Mozilla/5.0" \
+            https://rnalig-gui.streamlit.app/ || true
