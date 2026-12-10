@@ -11,7 +11,7 @@ pubchempy
 MDAnalysis
 matplotlib
 seaborn
-scikit-learn
+scikit-learn==1.6.1
 networkx
 viennaRNA
 # Optional: smaller pure-python helpers
