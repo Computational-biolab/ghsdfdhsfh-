@@ -614,7 +614,7 @@ for each RNA–ligand complex you upload or fetch.
 
     # -------- Option 1: Fetch PDB IDs externally ----------
     if mode.startswith("Option 1"):
-        st.markdown("Enter one PDB ID per line (e.g. `4JF2`, `1ARJ`).")
+        st.markdown("Enter one PDB ID per line (e.g. `4JF2`).")
         pdb_text = st.text_area(
             "PDB IDs",
             value="4JF2\n1ARJ",
