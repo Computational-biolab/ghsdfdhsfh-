@@ -617,7 +617,7 @@ for each RNA–ligand complex you upload or fetch.
         st.markdown("Enter one PDB ID per line (e.g. `4JF2`).")
         pdb_text = st.text_area(
             "PDB IDs",
-            value="4JF2\n1ARJ",
+            value="4JF2",
             height=100,
         )
         source = st.radio(
